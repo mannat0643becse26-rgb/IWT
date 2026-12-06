@@ -1,0 +1,50 @@
+\\Responsive Card Layout Using Flexbox
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Card Layout</title>
+    <style>
+        .container {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 20px;
+            justify-content: center;
+        }
+
+        .card {
+            width: 200px;
+            padding: 20px;
+            background: lightblue;
+            text-align: center;
+            border-radius: 10px;
+        }
+
+        @media (max-width: 600px) {
+            .card {
+                width: 100%;
+            }
+        }
+    </style>
+</head>
+<body>
+    <h1>Responsive Card Layout</h1>
+
+    <div class="container">
+        <div class="card">
+            <h2>HTML</h2>
+            <p>Learn HTML Basics</p>
+        </div>
+
+        <div class="card">
+            <h2>CSS</h2>
+            <p>Learn CSS Styling</p>
+        </div>
+
+        <div class="card">
+            <h2>JavaScript</h2>
+            <p>Learn JavaScript</p>
+        </div>
+    </div>
+</body>
+</html>
