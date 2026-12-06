@@ -1,0 +1,27 @@
+\\CSS Pseudo-elements
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Pseudo Elements</title>
+    <style>
+        p::first-letter {
+            color: red;
+            font-size: 30px;
+        }
+
+        h1::before {
+            content: "★ ";
+            color: orange;
+        }
+
+        h1::after {
+            content: " ★";
+            color: orange;
+        }
+    </style>
+</head>
+<body>
+    <h1>CSS Pseudo Elements</h1>
+    <p>This paragraph demonstrates first-letter styling.</p>
+</body>
+</html>
